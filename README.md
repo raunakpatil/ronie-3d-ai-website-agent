@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/ronie-wake.gif" alt="Ronie waking up, leaping into place and waving hello" width="760">
+
 # Ronie — a 3D AI agent for any website
 
 **Free to run · works with any 3D character and any world · plays games · open template included**
@@ -20,7 +22,11 @@ browser, for **$0 a month**.
 ![Blender](https://img.shields.io/badge/Blender-Python_pipeline-E87D0D?logo=blender&logoColor=white)
 ![No build step](https://img.shields.io/badge/build_step-none-555)
 
-<img src="docs/assets/ronie-wake.gif" alt="Ronie waking up, leaping into place and waving hello" width="760">
+
+
+https://github.com/user-attachments/assets/d2e59b68-9cc1-4470-bbe7-332f9dc39a1f
+
+
 
 <sub>Waking him up: the room powers on, he lifts his head, leaps to his spot, waves and starts talking.</sub>
 
